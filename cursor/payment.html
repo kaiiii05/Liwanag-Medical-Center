@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment Fee | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="protected-page">
+    <div class="top-strip">
+      <img src="components/socmed.png" alt="Social Media" class="socials" />
+      <div class="top-strip-name">
+        <img
+          src="components/name.png"
+          alt="Liwanag Medical Hospital"
+        />
+      </div>
+      <div class="profile-link">
+        <a href="profile.html" class="nav-profile-link" aria-label="Profile">
+          <img src="components/account-circle.png" alt="" class="nav-profile-icon" width="32" height="32" />
+        </a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <nav class="main-nav">
+        <div class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="services.html">Services</a>
+          <a class="active" href="payment.html">Payment</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="search-bar" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput" />
+          <img src="search-icon.svg" alt="Search" class="search-icon" id="searchIcon" />
+        </div>
+      </nav>
+    </header>
+
+    <main class="payment-center">
+      <section class="payment-panel payment-panel--fee">
+        <h2>Appointment Fee</h2>
+
+        <div id="paymentEmptyState" class="payment-empty" style="display: none">
+          <p class="payment-empty-title">No unpaid Appointment Fee</p>
+          <p><a class="payment-empty-link" href="services.html">Book an appointment</a></p>
+          <p><a class="payment-empty-link payment-empty-link--sub" href="profile.html">View my profile</a></p>
+        </div>
+
+        <div id="paymentFormWrapper" style="display: none">
+          <div id="paymentSummary" class="payment-summary-card" aria-live="polite"></div>
+          <div id="paymentAlert" class="alert" style="display: none"></div>
+          <form id="paymentForm">
+            <input type="hidden" id="paymentAppointmentId" value="" />
+            <p class="payment-form-heading">Pay with card (demo)</p>
+            <div class="payment-grid">
+              <div class="form-row">
+                <label for="first">First name</label>
+                <input id="first" type="text" required autocomplete="given-name" />
+              </div>
+              <div class="form-row">
+                <label for="last">Last name</label>
+                <input id="last" type="text" required autocomplete="family-name" />
+              </div>
+              <div class="form-row full">
+                <label for="cardName">Name on card</label>
+                <input id="cardName" type="text" required autocomplete="cc-name" />
+              </div>
+              <div class="form-row full">
+                <label for="cardNumber">Card number</label>
+                <input
+                  id="cardNumber"
+                  type="text"
+                  inputmode="numeric"
+                  required
+                  pattern="[0-9]{16}"
+                  title="Enter 16 digits"
+                  autocomplete="cc-number"
+                />
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Pay Appointment Fee</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

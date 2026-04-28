@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="protected-page">
+    <div class="top-strip">
+      <img src="components/socmed.png" alt="Social Media" class="socials" />
+      <div class="top-strip-name">
+        <img
+          src="components/name.png"
+          alt="Liwanag Medical Hospital"
+        />
+      </div>
+      <div class="profile-link">
+        <a href="profile.html" class="nav-profile-link" aria-label="Profile">
+          <img src="components/account-circle.png" alt="" class="nav-profile-icon" width="32" height="32" />
+        </a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <nav class="main-nav">
+        <div class="nav-links">
+          <a href="home.html">Home</a>
+          <a class="active" href="services.html">Services</a>
+          <a href="payment.html">Payment</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="search-bar" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput" />
+          <img src="search-icon.svg" alt="Search" class="search-icon" id="searchIcon" />
+        </div>
+      </nav>
+    </header>
+
+    <main class="content-wrap">
+      <h1 class="section-title">Hospital Services</h1>
+
+      
+      <section class="featured-telehealth" aria-labelledby="telehealth-heading">
+        <h2 id="telehealth-heading" class="subsection-title">Online mental health</h2>
+        <a href="services/appointment.html?service=online-psychology" class="card card-service card-service--featured">
+          <h3>Online Psychology Consultation</h3>
+          <p class="muted">
+            Connect with a licensed psychologist through a private <strong>video call</strong> from wherever you
+            feel comfortable. Pick a date and time, complete your Consultation Fee payment, and we will hold
+            your slot—then join using the link we send you before your appointment.
+          </p>
+          <span class="card-cta">Book video call →</span>
+        </a>
+      </section>
+
+      <h2 class="subsection-title subsection-title--spaced">In-hospital services</h2>
+      <section class="grid-3 services-grid">
+        <a href="services/appointment.html?service=emergency-care" class="card card-service">
+          <h3>Emergency Care</h3>
+          <p class="muted">24/7 emergency treatment with rapid response medical teams.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+        <a href="services/appointment.html?service=laboratory" class="card card-service">
+          <h3>Laboratory</h3>
+          <p class="muted">Accurate blood tests, diagnostics, and pathology services.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+        <a href="services/appointment.html?service=radiology" class="card card-service">
+          <h3>Radiology</h3>
+          <p class="muted">Advanced imaging services including X-ray, ultrasound, and CT scan.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+        <a href="services/appointment.html?service=outpatient-clinic" class="card card-service">
+          <h3>Outpatient Clinic</h3>
+          <p class="muted">Consult specialists for regular checkups and follow-up care.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+        <a href="services/appointment.html?service=maternity-pediatrics" class="card card-service">
+          <h3>Maternity & Pediatrics</h3>
+          <p class="muted">Compassionate care for mothers, newborns, and children.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+        <a href="services/appointment.html?service=rehabilitation" class="card card-service">
+          <h3>Rehabilitation</h3>
+          <p class="muted">Physical therapy and recovery plans tailored for each patient.</p>
+          <span class="card-cta">Book appointment →</span>
+        </a>
+      </section>
+      <div class="footer-space"></div>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

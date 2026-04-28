@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="protected-page">
+    <div class="top-strip">
+      <img src="components/socmed.png" alt="Social Media" class="socials" />
+      <div class="top-strip-name">
+        <img
+          src="components/name.png"
+          alt="Liwanag Medical Hospital"
+        />
+      </div>
+      <div class="profile-link">
+        <a href="profile.html" class="nav-profile-link" aria-label="Profile">
+          <img src="components/account-circle.png" alt="" class="nav-profile-icon" width="32" height="32" />
+        </a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <nav class="main-nav">
+        <div class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="payment.html">Payment</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="search-bar" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput" />
+          <img src="search-icon.svg" alt="Search" class="search-icon" id="searchIcon" />
+        </div>
+      </nav>
+    </header>
+
+    <main class="content-wrap">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-photo">
+            <img id="profileImage" src="components/account-circle.png" alt="Profile Photo" />
+          </div>
+          <div class="profile-info">
+            <h1 id="profileName">John Doe</h1>
+            <div class="profile-details">
+              <p><strong>Address:</strong> <span id="profileAddress">123 Main Street, Pampanga</span></p>
+              <p><strong>Account ID:</strong> <span id="profileAccountId">LMH-2024-001234</span></p>
+            </div>
+            <div class="profile-actions">
+              <a id="logoutBtn" href="#" class="profile-logout-btn">Log out</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-history">
+          <h2>Booking History</h2>
+          <div class="booking-list" id="bookingList"></div>
+        </div>
+      </div>
+      <div class="footer-space"></div>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book appointment | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="protected-page">
+    <div class="top-strip">
+      <img src="../components/socmed.png" alt="Social Media" class="socials" />
+      <div class="top-strip-name">
+        <img
+          src="../components/name.png"
+          alt="Liwanag Medical Hospital"
+        />
+      </div>
+      <div class="profile-link">
+        <a href="../profile.html" class="nav-profile-link" aria-label="Profile">
+          <img src="../components/account-circle.png" alt="" class="nav-profile-icon" width="32" height="32" />
+        </a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <nav class="main-nav">
+        <div class="nav-links">
+          <a href="../home.html">Home</a>
+          <a class="active" href="../services.html">Services</a>
+          <a href="../payment.html">Payment</a>
+          <a href="../about.html">About</a>
+        </div>
+        <div class="search-bar" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput" />
+          <img src="../search-icon.svg" alt="Search" class="search-icon" id="searchIcon" />
+        </div>
+      </nav>
+    </header>
+
+    <main class="content-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../services.html">Services</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Book appointment</span>
+      </nav>
+
+      <h1 class="section-title">Book an appointment</h1>
+      <p class="appointment-lead muted">
+        Choose your service, date, and time. Every booking requires the scheduling fee on the next step
+        (same for in-person visits and online psychology video calls).
+      </p>
+
+      <form id="appointmentForm" class="appointment-form">
+        <div id="appointmentAlert" class="alert" style="display: none"></div>
+
+        <div class="form-row-appointment">
+          <label for="appointmentService">Service</label>
+          <select id="appointmentService" name="service" required>
+            <option value="">Select a service</option>
+          </select>
+        </div>
+
+        <div id="onlineConsultNotice" class="online-consult-notice" role="region" aria-label="Online psychology video call" hidden>
+          <p class="online-consult-notice-title">Online psychology consultation (video call)</p>
+          <p class="muted">
+            You will meet your psychologist in a <strong>video call</strong> (not a phone-only call). After
+            you book, pay the Consultation Fee on the Payment page to confirm your slot. A secure video-call
+            link is sent to your email once the fee is paid.
+          </p>
+        </div>
+
+        <div class="form-row-appointment">
+          <label for="appointmentDate">Preferred date</label>
+          <input id="appointmentDate" name="date" type="date" required />
+        </div>
+
+        <div class="form-row-appointment">
+          <label for="appointmentTime">Preferred time</label>
+          <input id="appointmentTime" name="time" type="time" required />
+        </div>
+
+        <div class="form-row-appointment">
+          <label for="appointmentNotes">Notes <span class="optional">(optional)</span></label>
+          <textarea id="appointmentNotes" name="notes" rows="3" placeholder="Symptoms, questions, or special requests"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary appointment-submit">Confirm appointment</button>
+      </form>
+
+      <div class="footer-space"></div>
+    </main>
+
+    <script src="../auth.js"></script>
+  </body>
+</html>

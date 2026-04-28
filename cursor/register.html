@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="layout-center bg-pattern">
+    <main class="register-panel">
+      <h1>Create Account</h1>
+      <p class="muted">Please register first to access hospital services.</p>
+
+      <div id="registerAlert" class="alert error"></div>
+
+      <form id="registerForm">
+        <div class="form-grid">
+          <div class="form-row">
+            <label class="form-label-dark" for="firstName">Firstname</label>
+            <input id="firstName" name="firstName" type="text" required />
+          </div>
+          <div class="form-row">
+            <label class="form-label-dark" for="lastName">Lastname</label>
+            <input id="lastName" name="lastName" type="text" required />
+          </div>
+          <div class="form-row" style="grid-column: 1 / -1">
+            <label class="form-label-dark" for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="form-row">
+            <label class="form-label-dark" for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+          <div class="form-row">
+            <label class="form-label-dark" for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" required />
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">Create Account</button>
+      </form>
+
+      <p class="muted">Already have an account? <a href="login.html">Login here</a>.</p>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

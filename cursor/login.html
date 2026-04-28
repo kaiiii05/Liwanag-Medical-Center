@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-pattern login-page">
+    <main class="auth-layout">
+      <section class="auth-left">
+        <div class="logo-mark">
+          <img
+            class="hospital-logo login-logo"
+            src="components/hops name.png"
+            alt="Liwanag Medical Hospital"
+          />
+        </div>
+
+        <form id="loginForm" class="auth-form login-form-lower">
+          <div id="loginAlert" class="alert error"></div>
+
+          <div class="form-row">
+            <label for="loginEmail">Phone or Email:</label>
+            <input id="loginEmail" name="email" type="text" required />
+          </div>
+
+          <div class="form-row">
+            <label for="loginPassword">Password:</label>
+            <input id="loginPassword" name="password" type="password" required />
+          </div>
+
+          <button class="btn btn-login" type="submit">Login</button>
+
+          <div class="helper-links">
+            <a href="register.html">Create an account</a>.<br />
+            <a href="register.html">Reset Password</a>.
+          </div>
+        </form>
+      </section>
+
+      <section class="auth-right" aria-label="Hospital care background"></section>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

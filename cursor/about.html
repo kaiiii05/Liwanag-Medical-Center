@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Liwanag Medical Hospital</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="protected-page">
+    <div class="top-strip">
+      <img src="components/socmed.png" alt="Social Media" class="socials" />
+      <div class="top-strip-name">
+        <img
+          src="components/name.png"
+          alt="Liwanag Medical Hospital"
+        />
+      </div>
+      <div class="profile-link">
+        <a href="profile.html" class="nav-profile-link" aria-label="Profile">
+          <img src="components/account-circle.png" alt="" class="nav-profile-icon" width="32" height="32" />
+        </a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <nav class="main-nav">
+        <div class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="payment.html">Payment</a>
+          <a class="active" href="about.html">About</a>
+        </div>
+        <div class="search-bar" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput" />
+          <img src="search-icon.svg" alt="Search" class="search-icon" id="searchIcon" />
+        </div>
+      </nav>
+    </header>
+
+    <main class="content-wrap">
+      <h1 class="section-title">About Liwanag Medical Hospital</h1>
+      <section class="card about-intro">
+        <p>
+          Liwanag Medical Hospital is dedicated to giving every patient trusted, compassionate, and
+          modern healthcare. We focus on patient safety, affordable services, and highly trained
+          medical professionals.
+        </p>
+        <p>
+          Mission: To provide quality healthcare for Filipino families through excellence and
+          innovation.
+        </p>
+        <p>
+          Vision: To be the most trusted community hospital in Pampanga and nearby provinces.
+        </p>
+      </section>
+
+      <section id="doctors" class="about-doctors-section" aria-labelledby="doctors-heading">
+        <h2 id="doctors-heading" class="section-heading">Our doctors by service</h2>
+        <p class="about-doctors-lead muted">
+          Each service—including online psychology—has a lead clinician you may see in consultations or care
+          planning. All are fully licensed and follow evidence-based practice.
+        </p>
+        <div class="grid-3 doctors-by-service">
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Online Psychology</p>
+            <h3>Dr. Sofia Navarro</h3>
+            <p class="doctor-role">Clinical Psychologist</p>
+            <p class="muted">
+              Lead for online psychology: 11 years in counseling and telehealth. Online consultations are
+              <strong>video calls</strong> for stress, anxiety, mood, and life transitions. Book via Services →
+              Online Psychology Consultation.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Emergency Care</p>
+            <h3>Dr. Miguel Santos</h3>
+            <p class="doctor-role">Emergency Medicine Physician</p>
+            <p class="muted">
+              Lead for the ER: 12 years in acute care, triage, and stabilization. Oversees rapid response
+              teams and emergency protocols 24/7.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Laboratory</p>
+            <h3>Dr. Isabel Cruz</h3>
+            <p class="doctor-role">Clinical Pathologist</p>
+            <p class="muted">
+              Lead for Laboratory: 9 years in diagnostic testing and lab quality. Reviews complex blood work,
+              cultures, and pathology reports with the clinical team.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Radiology</p>
+            <h3>Dr. Paolo Garcia</h3>
+            <p class="doctor-role">Radiologist</p>
+            <p class="muted">
+              Lead for Imaging: 14 years interpreting X-ray, ultrasound, and CT. Works closely with
+              referring doctors to guide diagnosis and follow-up imaging.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Outpatient Clinic</p>
+            <h3>Dr. Roberto Dela Cruz</h3>
+            <p class="doctor-role">Internal Medicine</p>
+            <p class="muted">
+              Lead for Outpatient: 11 years in adult checkups, chronic disease management, and specialist
+              referrals for ongoing outpatient care.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Maternity &amp; Pediatrics</p>
+            <h3>Dr. Angela Reyes</h3>
+            <p class="doctor-role">Pediatrician &amp; Obstetrician</p>
+            <p class="muted">
+              Lead for Mothers &amp; Children: 10 years supporting pregnancy, delivery planning, newborn care,
+              and pediatric visits through adolescence.
+            </p>
+          </article>
+          <article class="card doctor-card">
+            <p class="doctor-service-tag">Rehabilitation</p>
+            <h3>Dr. Lena Torres</h3>
+            <p class="doctor-role">Physiatrist</p>
+            <p class="muted">
+              Lead for Rehab: 8 years in physical medicine. Designs recovery plans after injury or surgery
+              and coordinates therapy with our rehabilitation staff.
+            </p>
+          </article>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
