@@ -8,11 +8,5 @@
       "destination": "/login",
       "permanent": false
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/:path",
-      "destination": "/:path.html"
-    }
   ]
 }

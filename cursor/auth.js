@@ -143,7 +143,7 @@ function currentUser() {
 
 function requireAuth() {
   if (!currentUser()) {
-    window.location.href = "login.html";
+    window.location.href = "/login";
   }
 }
 
@@ -152,7 +152,8 @@ function isPublicAuthPage() {
   const path = window.location.pathname || "";
   const href = window.location.href || "";
   const lastSegment = (path.split(/[/\\]/).pop() || href.split(/[/\\]/).pop() || "").toLowerCase();
-  return lastSegment === "login.html" || lastSegment === "register.html";
+  const normalized = lastSegment.endsWith(".html") ? lastSegment.slice(0, -5) : lastSegment;
+  return normalized === "login" || normalized === "register";
 }
 
 function attachLogout() {
@@ -161,7 +162,7 @@ function attachLogout() {
   logoutBtn.addEventListener("click", (event) => {
     event.preventDefault();
     clearSession();
-    window.location.href = "login.html";
+    window.location.href = "/login";
   });
 }
 
@@ -213,7 +214,7 @@ function setupRegisterPage() {
     form.reset();
 
     setTimeout(() => {
-      window.location.href = "login.html";
+      window.location.href = "/login";
     }, 1200);
   });
 }
@@ -224,7 +225,7 @@ function setupLoginPage() {
 
   const active = currentUser();
   if (active) {
-    window.location.href = "home.html";
+    window.location.href = "/home";
     return;
   }
 
@@ -246,7 +247,7 @@ function setupLoginPage() {
     setSession(user.email);
     showAlert("loginAlert", "Login successful. Redirecting...", "success");
     setTimeout(() => {
-      window.location.href = "home.html";
+      window.location.href = "/home";
     }, 800);
   });
 }
@@ -335,7 +336,7 @@ function setupPaymentForm() {
     const stillUnpaid = getLatestUnpaidAppointment(user.email);
     if (!stillUnpaid) {
       setTimeout(() => {
-        window.location.href = "profile.html";
+        window.location.href = "/profile";
       }, 1400);
     } else {
       setTimeout(() => {
@@ -385,7 +386,7 @@ function setupAppointmentForm() {
 
     const user = currentUser();
     if (!user) {
-      window.location.href = "../login.html";
+      window.location.href = "/login";
       return;
     }
 
@@ -414,7 +415,7 @@ function setupAppointmentForm() {
       : "Appointment booked. Continue to pay the Appointment Fee...";
     showAlert("appointmentAlert", payMsg, "success");
     setTimeout(() => {
-      window.location.href = "../payment.html";
+      window.location.href = "/payment";
     }, 900);
   });
 }
